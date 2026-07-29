@@ -1061,8 +1061,8 @@ const TrackOrder = () => {
                     Call Support
                   </h4>
                   <p className="text-gray-600">
-                    <a href="tel:9116131960" className="hover:underline">
-                      9116131960
+                    <a href="tel:+917375886688" className="hover:underline">
+                      7375886688
                     </a>
                   </p>
                 </div>
@@ -1074,10 +1074,10 @@ const TrackOrder = () => {
                   <h4 className="font-semibold text-gray-900 mb-1">Email Us</h4>
                   <p className="text-gray-600 text-sm">
                     <a
-                      href="mailto:info@lioniesfashion.com"
+                      href="mailto:info@verilyuniquefashion.com"
                       className="hover:underline"
                     >
-                      info@lioniesfashion.com
+                      info@verilyuniquefashion.com
                     </a>
                   </p>
                 </div>

@@ -16,11 +16,6 @@
 //     </Provider>,
 //   );
 
-
-
-
-
-
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import App from './App.js';
@@ -38,7 +33,7 @@ createRoot(document.getElementById('root')!).render(
     <Provider store={store}>
       <GoogleOAuthProvider clientId={clientId}>
         <AuthProvider>
-          <BrowserRouter>
+          <BrowserRouter future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
             <App />
           </BrowserRouter>
         </AuthProvider>

@@ -699,9 +699,9 @@ const Navbar: React.FC<NavbarProps> = ({ onCartClick, cartItemCount }) => {
             <Link to="/" className="flex items-center relative group">
               <div className="relative" style={{ borderColor: primaryColor }}>
                 <img
-                  src="/home/rajshala-logo.png"
-                  alt="/"
-                  className="transition-all duration-300 sm:w-16 md:w-24 rounded-lg"
+                  src="/VerilyLogo.png"
+                  alt="Verily Unique"
+                  className="w-20 rounded-lg transition-all duration-300 sm:w-24 md:w-28"
                 />
               </div>
             </Link>

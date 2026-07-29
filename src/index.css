@@ -55,54 +55,54 @@ body{
   scrollbar-width: none;
 }
 
-/* Finunique brand color variables */
+/* Verily Unique brand color variables */
 :root {
-  --finunique-blue-1: #384d89;
-  --finunique-blue-2: #2a4172;
-  --finunique-blue-3: #1b2e4f;
-  --finunique-blue-4: #14263f;
-  --finunique-purple-1: #999797;
-  --finunique-purple-2: #545252;
-  --finunique-purple-3: #999797;
-  --finunique-purple-4: #999797;
+  --verily-unique-blue-1: #384d89;
+  --verily-unique-blue-2: #2a4172;
+  --verily-unique-blue-3: #1b2e4f;
+  --verily-unique-blue-4: #14263f;
+  --verily-unique-purple-1: #999797;
+  --verily-unique-purple-2: #545252;
+  --verily-unique-purple-3: #999797;
+  --verily-unique-purple-4: #999797;
 }
 
-/* Custom hover effects for finunique colors */
-.finunique-hover-primary:hover {
-  color: var(--finunique-purple-1) !important;
+/* Custom hover effects for verily-unique colors */
+.verily-unique-hover-primary:hover {
+  color: var(--verily-unique-purple-1) !important;
 }
 
-.finunique-hover-secondary:hover {
-  color: var(--finunique-blue-1) !important;
+.verily-unique-hover-secondary:hover {
+  color: var(--verily-unique-blue-1) !important;
 }
 
 /* Custom button styles */
-.finunique-btn-primary {
-  background-color: var(--finunique-blue-2);
+.verily-unique-btn-primary {
+  background-color: var(--verily-unique-blue-2);
   color: white;
   transition: all 0.3s ease;
 }
 
-.finunique-btn-primary:hover {
-  background-color: var(--finunique-blue-3);
+.verily-unique-btn-primary:hover {
+  background-color: var(--verily-unique-blue-3);
 }
 
-.finunique-btn-accent {
-  background-color: var(--finunique-purple-1);
+.verily-unique-btn-accent {
+  background-color: var(--verily-unique-purple-1);
   color: white;
   transition: all 0.3s ease;
 }
 
-.finunique-btn-accent:hover {
-  background-color: var(--finunique-purple-2);
+.verily-unique-btn-accent:hover {
+  background-color: var(--verily-unique-purple-2);
 }
 
 /* Custom gradient backgrounds */
-.finunique-gradient-blue {
+.verily-unique-gradient-blue {
   background: #E8E8E8;
 }
 
-.finunique-gradient-purple {
+.verily-unique-gradient-purple {
   background: #999797;
 }
 
@@ -164,20 +164,20 @@ body{
   background: #a8a8a8;
 }
 
-/* Finunique brand color utilities */
-.text-finunique-primary {
+/* Verily Unique brand color utilities */
+.text-verily-unique-primary {
   color: #384d89;
 }
 
-.text-finunique-accent {
+.text-verily-unique-accent {
   color: #787878;
 }
 
-.bg-finunique-primary {
+.bg-verily-unique-primary {
   background-color: #384d89;
 }
 
-.bg-finunique-accent {
+.bg-verily-unique-accent {
   background-color: #787878;
 }
 

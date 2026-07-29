@@ -695,9 +695,9 @@ useEffect(() => {
                 {/* Logo */}
                 <div className="mb-6">
                   <img
-                    src="/home/rajshala-logo.png"
-                    alt="logo"
-                    className="w-28 h-auto"
+                    src="/VerilyLogo.png"
+                    alt="Verily Unique"
+                    className="h-24 w-24 rounded-lg object-cover"
                   />
                 </div>
 

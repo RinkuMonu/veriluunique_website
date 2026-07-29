@@ -22,7 +22,7 @@
 //       <section className="tp-page-area pb-80 pt-50">
 //         <div className="container">
 //           <div className="ck-content">
-//             <h1 className="section-heading"><strong>Cookie Policy for L.B men's wear Store</strong></h1>
+//             <h1 className="section-heading"><strong>Cookie Policy for Verily Unique</strong></h1>
 //             <p>Last updated: Feb, 20, 2024</p>
 
 //             <h3 className="section-heading"><strong>What Are Cookies</strong></h3>
@@ -76,7 +76,7 @@
 //             <p>For more general information on cookies, please read the <a href="https://www.cookiespolicy.com">Cookies Policy</a>.</p>
 //             <p>If you still have questions, you can contact us using the following contact methods:</p>
 //             <ul className="terms-list">
-//               <li>Email: <a href="mailto:Info@Finunique Small Pvt Ltd.in">info@lioniesfashion.com</a></li>
+//               <li>Email: <a href="mailto:info@verilyuniquefashion.com">info@verilyuniquefashion.com</a></li>
 //             </ul>
 //           </div>
 //         </div>
@@ -203,7 +203,7 @@ const Cookies = () => {
                       <p className="text-xs text-gray-600">Contact our support</p>
                     </div>
                     <a 
-                      href="mailto:info@lioniesfashion.com" 
+                      href="mailto:info@verilyuniquefashion.com" 
                       className="bg-indigo-600 hover:bg-indigo-700 text-white rounded-full px-3 py-1 text-sm transition-colors"
                     >
                       Email Us
@@ -226,7 +226,7 @@ const Cookies = () => {
                     </div>
                   </div>
                   <p className="text-indigo-100 mt-4 max-w-3xl">
-                    This policy explains how L.B men's wear Store uses cookies and similar technologies to recognize you when you visit our websites.
+                    This policy explains how Verily Unique uses cookies and similar technologies to recognize you when you visit our websites.
                   </p>
                 </div>
                 
@@ -389,10 +389,10 @@ const Cookies = () => {
                       <p className="text-gray-600 mb-4">You can contact us using the following contact methods:</p>
                       <div className="flex flex-col sm:flex-row gap-3">
                         <a 
-                          href="mailto:info@lioniesfashion.com" 
+                          href="mailto:info@verilyuniquefashion.com" 
                           className="inline-flex items-center px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white rounded-lg transition-colors"
                         >
-                          <span>Email: info@lioniesfashion.com</span>
+                          <span>Email: info@verilyuniquefashion.com</span>
                         </a>
                         <a 
                           href="/contact" 
