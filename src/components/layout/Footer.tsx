@@ -4,7 +4,7 @@ import { FaInstagram, FaPinterestP } from "react-icons/fa";
 import { FaXTwitter } from "react-icons/fa6";
 import { FaFacebookF } from "react-icons/fa";
 import { PiCoatHangerDuotone } from "react-icons/pi";
-import { FiPhone } from "react-icons/fi";
+import { FiMapPin, FiPhone } from "react-icons/fi";
 
 export default function Footer() {
 
@@ -82,7 +82,13 @@ export default function Footer() {
       <div className="relative z-10 max-w-6xl mx-auto px-6 py-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
 
         <div>
-          <img src="/home/rajshala-logo.png" alt="footer-Logo" className="h-24 bg-gray-100 p-3 rounded-md mb-4" />
+          <div className="mb-4 flex h-28 w-28 items-center justify-center overflow-hidden rounded-lg bg-white shadow-md">
+            <img
+              src="/VerilyLogo.png"
+              alt="Verily Unique"
+              className="h-full w-full scale-[1.65] object-contain"
+            />
+          </div>
           <p className="text-sm leading-relaxed text-gray-300 mt-5">
             Premium men’s wear crafted for style, comfort, and confidence. Every outfit is designed to elevate your everyday look.
           </p>
@@ -104,13 +110,13 @@ export default function Footer() {
         <div>
           <h3 className="text-white font-semibold text-lg mb-4 relative after:absolute after:left-0 after:-bottom-1 after:w-10 after:h-[2px] after:bg-[#cba146]">Visit Us On</h3>
           <ul className="space-y-2 text-sm text-gray-300">
-            <li className="hover:text-[#cba146] transition flex items-start gap-2">
-              📍
-              <div className="leading-snug">
-              11,12
-SITA RAM COLONY, TONK ROAD,Jaipur
- Rajasthan, 302029
-              </div>
+            <li className="flex items-start gap-3 transition hover:text-[#cba146]">
+              <FiMapPin className="mt-1 shrink-0 text-lg text-[#cba146]" aria-hidden="true" />
+              <address className="not-italic leading-snug">
+                Plot No. 417, Near Vishal Mega Mart<br />
+                Gurgaon Road, Sector 20<br />
+                Gurugram, Gurugram, Haryana 122016
+              </address>
             </li>
 
            
@@ -123,16 +129,16 @@ SITA RAM COLONY, TONK ROAD,Jaipur
 
 <ul>
    <li>
-              <Link to="mailto:info@lioniesfashion.com" className="hover:text-[#cba146] transition flex items-center gap-2 pt-4">
-                info@lioniesfashion.com
+              <Link to="mailto:info@verilyuniquefashion.com" className="hover:text-[#cba146] transition flex items-center gap-2 pt-4">
+                info@verilyuniquefashion.com
               </Link>
             </li>
              <li>
              <Link
-  to="tel:+919251582698"
+  to="tel:+917375886688"
   className="hover:text-[#cba146] transition flex items-center gap-2 pt-4"
 >
-  <FiPhone /> 8107743839
+  <FiPhone /> 7375886688
 </Link>
             </li>
 </ul>
@@ -218,7 +224,7 @@ SITA RAM COLONY, TONK ROAD,Jaipur
       {/* Copyright */}
      <div className="relative z-10 border-t border-white/10 text-center py-4 text-sm text-gray-400">
   © {new Date().getFullYear()} 
-  <span className="font-medium text-white"> L.B men's wear Store</span>. 
+  <span className="font-medium text-white"> Verily Unique</span>. 
   All rights reserved.  
   <br />
 {/* 

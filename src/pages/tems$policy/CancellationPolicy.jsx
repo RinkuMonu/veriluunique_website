@@ -21,8 +21,7 @@
 //           <div className="ck-content">
 //             <h3 className="section-heading">
 //               <strong>
-//                 Cancellation Policy for JAJAM Unique Tech Solutions Private
-//                 Limited. Pvt Ltd
+//                 Cancellation Policy for Verily Unique
 //               </strong>
 //             </h3>
 //             <p>Last updated: Feb, 20, 2024</p>
@@ -160,8 +159,8 @@
 //             <p>
 //               If you have any questions about this Privacy Policy, You can
 //               contact us via email at{" "}
-//               <a className="text-blue-600 pe-1" href="mailto:info@JAJAM.com">
-//               info@JAJAM.com
+//               <a className="text-blue-600 pe-1" href="mailto:info@verilyuniquefashion.com">
+//               info@verilyuniquefashion.com
 //               </a>
 //                 and call us at 
 //               <a className="text-blue-600 ps-1" href="tel:=01414511098">
@@ -391,7 +390,7 @@
                     
 //                     <div className="space-y-6">
 //                       <p className="text-gray-700 leading-relaxed">
-//                         The cancellation policy of L.B men's wear Store serves as a
+//                         The cancellation policy of Verily Unique serves as a
 //                         structured framework that outlines the terms and conditions for
 //                         canceling services, projects, or subscriptions. It is designed to
 //                         provide clarity and transparency regarding how cancellations
@@ -710,10 +709,10 @@
 //                                 <h4 className="font-bold">Email Support</h4>
 //                               </div>
 //                               <a 
-//                                 href="mailto:info@JAJAM.com" 
+//                                 href="mailto:info@verilyuniquefashion.com" 
 //                                 className="text-white hover:underline flex items-center"
 //                               >
-//                                 info@JAJAM.com
+//                                 info@verilyuniquefashion.com
 //                               </a>
 //                               <p className="text-sm opacity-80 mt-2">Typically responds within 24 hours</p>
 //                             </div>
@@ -812,7 +811,7 @@ export default function CancellationPolicy() {
       <div className="text-center mb-12">
         <h1 className="text-4xl font-extrabold text-[#393838] mb-4">Cancellation Policy</h1>
         <p className="text-md text-gray-600">
-         At L.B men's wear Store , we understand that plans can change. To make your shopping experience flexible and stress-free, we offer order cancellations under the following conditions:
+         At Verily Unique, we understand that plans can change. To make your shopping experience flexible and stress-free, we offer order cancellations under the following conditions:
         </p>
       </div>
 
@@ -823,13 +822,13 @@ export default function CancellationPolicy() {
 
         <h3 className="text-lg font-semibold text-[#393838]">1. Order Cancellation Before Shipping</h3>
         <p className="text-justify text-gray-700 leading-relaxed">
-          You can cancel your order within 24 hours of placing it, or at any time before it has been shipped. To cancel, please email us at info@lioniesfashion.com with your Order ID. In these cases, a full refund will be issued to your original payment method.
+          You can cancel your order within 24 hours of placing it, or at any time before it has been shipped. To cancel, please email us at info@verilyuniquefashion.com with your Order ID. In these cases, a full refund will be issued to your original payment method.
         </p>
 
         <h3 className="text-lg font-semibold text-[#393838]">2. Cancelling an Order After Shipping</h3>
         <p className="text-justify text-gray-700 leading-relaxed">
           If your order has already been shipped but not yet delivered, please contact us immediately at
-          <a href="mailto:info@lioniesfashion.com" className="text-blue-600"> info@lioniesfashion.com </a> 
+          <a href="mailto:info@verilyuniquefashion.com" className="text-blue-600"> info@verilyuniquefashion.com </a> 
           Once the package is returned to us, we will process a refund minus any applicable shipping charges.
         </p>
 

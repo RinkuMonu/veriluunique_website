@@ -125,7 +125,7 @@ const Banner: React.FC = () => {
         <Swiper
           slidesPerView={1}
           spaceBetween={0}
-          loop={true}
+          loop={banners.length > 1}
           pagination={{
             clickable: true,
             dynamicBullets: true,

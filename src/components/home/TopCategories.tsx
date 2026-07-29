@@ -4,7 +4,7 @@ import { Link } from "react-router-dom"
 import { ArrowRight, Sparkles } from "lucide-react"
 
 import { Swiper, SwiperSlide } from "swiper/react"
-import { Navigation, Autoplay } from "swiper/modules"
+import { Autoplay } from "swiper/modules"
 
 import "swiper/css"
 import "swiper/css/navigation"
@@ -15,8 +15,8 @@ export default function TopCategories() {
   const referenceWebsite = import.meta.env.VITE_REFERENCE_WEBSITE
   const baseUrliMAGE = import.meta.env.VITE_API_BASE_URL_IMAGE;
 
-  const linkUrl = (text) => {
-    return text
+  const linkUrl = (text = "") => {
+    return String(text)
       .toLowerCase()
       .trim()
       .replace(/\s+/g, "-")
@@ -79,9 +79,14 @@ export default function TopCategories() {
             1280: { slidesPerView: 5 },
           }}
         >
-          {categories.map((name, index) => (
+          {categories.map((category, index) => {
+            const name = typeof category === "string" ? category : category?.name
+            const image = typeof category === "string" ? "" : category?.image
+            const description = typeof category === "string" ? "" : category?.description
+
+            return (
             <SwiperSlide key={index} className="pb-10">
-              <Link to={`/category/${linkUrl(name?.name)}`} className="group block h-full">
+              <Link to={`/category/${linkUrl(name)}`} className="group block h-full">
 
                 <div
                   className="bg-white rounded-xl border-2 overflow-hidden h-[72vh] transition-all duration-300 hover:shadow-xl hover:-translate-y-2"
@@ -98,8 +103,8 @@ export default function TopCategories() {
                   {/* Image */}
                   <div className="relative h-80 overflow-hidden">
                     <img
-                      src={`${baseUrliMAGE}${name?.image}` || "/placeholder.svg"}
-                      alt={name?.name}
+                      src={image ? `${baseUrliMAGE}${image}` : "/placeholder.svg"}
+                      alt={name || "Category"}
                       className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110"
                     />
 
@@ -118,7 +123,7 @@ export default function TopCategories() {
                   {/* Content */}
                   <div className="p-6">
                     <h3 className="text-md font-bold mb-3" style={{ color: "#1B2E4F" }}>
-                      {name?.name}
+                      {name}
                     </h3>
 
                     <div
@@ -127,9 +132,8 @@ export default function TopCategories() {
                     />
 
                     <p className="text-gray-600 text-[12px] mb-4 line-clamp-2">
-                      {name?.description
-                        ? name?.description
-                        : `Explore our premium collection of ${name?.name?.toLowerCase()} with authentic craftsmanship and quality materials.`}
+                      {description ||
+                        `Explore our premium collection of ${name.toLowerCase()} with authentic craftsmanship and quality materials.`}
                     </p>
 
                     <div className="flex items-center text-sm font-medium group-hover:translate-x-1 transition-transform duration-300">
@@ -140,7 +144,8 @@ export default function TopCategories() {
                 </div>
               </Link>
             </SwiperSlide>
-          ))}
+            )
+          })}
         </Swiper>
 
         {/* Bottom Message */}
